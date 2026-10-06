@@ -1,13 +1,12 @@
 #  Adrian /* zuloide */
 
 web development student (DAW) and creative. 
-focused on frontend, raw layouts, and visual identities. 
+focused on frontend and visual identities. 
 
 ---
 
 ### tech & stack
-* **frontend:** semantic HTML5, modern CSS, styling systems & working through modern JavaScript.
-* **backend:** Java foundations, object-oriented design & backend logic.
+* **frontend:** HTML5, CSS, JavaScript.
 * **design & visuals:** branding, experimental graphics, cover art, poster work & UI assets.
   
 ---
